@@ -128,8 +128,8 @@ importers:
         specifier: 4.29.2
         version: 4.29.2
       dprint:
-        specifier: ^0.57.4
-        version: 0.57.4
+        specifier: ^0.66.0
+        version: 0.66.0
       eslint:
         specifier: ^10.11.0
         version: 10.11.0(jiti@2.7.0)(supports-color@10.2.2)
@@ -835,79 +835,101 @@ packages:
     peerDependencies:
       postcss-selector-parser: ^7.1.1
 
-  '@dprint/android-arm64@0.57.4':
-    resolution: {integrity: sha512-vpafWVSNbB5ShCThZC3O5xOPsdxc2oeLedFVCsscSRf/iR6WZ62ROU2AGcxsJyE2y4/vxivejenbNYjWxL24sQ==}
+  '@dprint/android-arm64@0.66.0':
+    resolution: {integrity: sha512-lTamltI4yXtgzT6ejcKF6YyZFIRo/G8z+TAILBaz0uWWYvIXDfYlspLHQv+o+pHwzr8Bm/GRwLBKZlMRnu8i1Q==}
     cpu: [arm64]
     os: [android]
 
-  '@dprint/android-x64@0.57.4':
-    resolution: {integrity: sha512-Zv2I12Zs9IK8yv1wdXGWluUram9h8Acy3NuF/7WzsxIfdlmnWzUGxoc4Z0dno6aJpv0ViXybkIHPvDKrQnvxVA==}
+  '@dprint/android-x64@0.66.0':
+    resolution: {integrity: sha512-KJoLRdyVLJKYoF6IYv5BklRNlCx5At1UbR5DRfvu1txrbFJh7dXpZTDbCtQvvvbXLjp918IPhSdt7m6OyGae9w==}
     cpu: [x64]
     os: [android]
 
-  '@dprint/darwin-arm64@0.57.4':
-    resolution: {integrity: sha512-2V1BzlP+5aLxMaq77MUn2EdRX+UtOq34QjyMwpq1wQkR5MAT2cglJro4Eh1tsI+btjt3FMsX4/PLvz6eUSLl3g==}
+  '@dprint/darwin-arm64@0.66.0':
+    resolution: {integrity: sha512-I55a+M6x+JI8jKbZtdoUAxAWkKIMxurTsHaPQcIMLofMKe3L/ydjXudyjechULIpRhb0A0eYotmlvplbiY1rcw==}
     cpu: [arm64]
     os: [darwin]
 
-  '@dprint/darwin-x64@0.57.4':
-    resolution: {integrity: sha512-dQfzBLBQro1O+CxIkIVc9LJqgYsWCKXTf+3QA0Gq/NjW6KPBwlbiCquew3UOeWwGEvarNSA0/Rvz5J8HnykTPA==}
+  '@dprint/darwin-x64@0.66.0':
+    resolution: {integrity: sha512-MaGFSh24jDsqsbRnGpzz0bd2cSQmCveW6jlGc7PFY/6GR3E0byfSbuR05XDWzIlbNXgJCFk7oNcYtB8lsAX+Ug==}
     cpu: [x64]
     os: [darwin]
+
+  '@dprint/freebsd-arm64@0.66.0':
+    resolution: {integrity: sha512-LCwv3aBC5+9gdMY9muqiWyzDr9/U+cGo9weVgiWiAfa/kZz2lQSgnXtChLePVGsUdOC8hR8YEsRI36cb5kFXOg==}
+    cpu: [arm64]
+    os: [freebsd]
+
+  '@dprint/freebsd-x64@0.66.0':
+    resolution: {integrity: sha512-S5tHRvhrFugsr4Wf1GtfhHyv66lQjUlcqp7cLP1z3amHhotGIMe02wCxKpBKpWQGk6z/XoERHHhLOaHV4i/2fw==}
+    cpu: [x64]
+    os: [freebsd]
 
   '@dprint/json@0.25.0':
     resolution: {integrity: sha512-J3RAj2bGwrkI0UyqYlmL0eLEwz9l5AX5Y9hgG8Ra4VEqydw6Is6wXn3SecC7lRWenGQw3Cr6j1FnhkdGtR82vw==}
 
-  '@dprint/linux-arm64-glibc@0.57.4':
-    resolution: {integrity: sha512-zFCgx2E2szEnMgtBCKiI/G5vV5mi7rnTVDMB2FrIa6JheqF8pgfrx6m3HWzIed74cFM3/KCH0LmIfCNZT5vRfw==}
+  '@dprint/linux-arm64-glibc@0.66.0':
+    resolution: {integrity: sha512-gdEekUodpJIS+v1g40odO08pT+fEK/04566F3zKLN9nGYqrfzaE+6E75zMb3UWuKbTf5fKs9OEOV4lzNePIzBg==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@dprint/linux-arm64-musl@0.57.4':
-    resolution: {integrity: sha512-8DV33dU5c5vp/TJJp4Dy/4HYc4r5KidlMJgoiG0S9JMygVGjhrXRNiI/C7M9hLgsamqeLYt4MWfEGKvtgOwoew==}
+  '@dprint/linux-arm64-musl@0.66.0':
+    resolution: {integrity: sha512-gU7C8fqVwitEIOXoKlHXCF0/ICTBZUj/5etZNZganKXmo6GBX4EINfxq5U1i9KoL7i6YOstJikhhQZzbTuMqlw==}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@dprint/linux-loong64-glibc@0.57.4':
-    resolution: {integrity: sha512-166HbqGPMiKjCUuaiG6xyKrw8EKFF6vPBcmwFWUYHpZE6ipVVxt1Zen9957FXoxqyA5aspmK72eQGm72dQI2Yg==}
+  '@dprint/linux-loong64-glibc@0.66.0':
+    resolution: {integrity: sha512-mbi6Kep4cCvPIiQ19EbWK/ytU18/ARWZvjeuaChW/gOz39xkkY5+DhSUPW46TVdFD/sL81IHqforsbsSqdxVTA==}
     cpu: [loong64]
     os: [linux]
     libc: [glibc]
 
-  '@dprint/linux-loong64-musl@0.57.4':
-    resolution: {integrity: sha512-TTNKhwDj4qCWSiP20pdktb/mF0MfjVnXEcCXAd37ll6lx+ri4M5aQKyeyFL1pVGU9msjQv++UTU7MGF9uKfOzA==}
+  '@dprint/linux-loong64-musl@0.66.0':
+    resolution: {integrity: sha512-u0UcUySXztVRttTVdRorjRnhukVbD30fREHvp2MlqvNhDmh93N9jGWzya1iM4NzW0PiTZX68CUJ21SwZBQZOSQ==}
     cpu: [loong64]
     os: [linux]
     libc: [musl]
 
-  '@dprint/linux-ppc64-glibc@0.57.4':
-    resolution: {integrity: sha512-kQGTaEoZIk+aHtEltz+nBQ54dhJ3dSxN4jxBOnK2wYCTaMkRnGxfF9Uwc29u/BL3Fw6ieDOJCSHy2VWFZdyctA==}
+  '@dprint/linux-ppc64-glibc@0.66.0':
+    resolution: {integrity: sha512-iTS/4sWmGFPAcgRGaiNBIGovICGYOa/RXtXveF3QGLXWtuxsSTeWDlNuL1dkQWIu5vl8navXdI63pJ5SUPOccg==}
     cpu: [ppc64]
     os: [linux]
     libc: [glibc]
 
-  '@dprint/linux-ppc64-musl@0.57.4':
-    resolution: {integrity: sha512-NuhwpDFzyBovfpI3M47eBUju8eCxR7tfrMpPBWXyl9YgX0JeBZt6clOV/fwJ2P3DE/ARD9xoyQSGgHzDoSFlOQ==}
+  '@dprint/linux-ppc64-musl@0.66.0':
+    resolution: {integrity: sha512-dwAl+C7JDt4CFHzJfW7N+re65pHmK8/vnhNfuwE8HhSGzEmQ4TfNddd1U8nPtbsD4qM/C7Olm9J38JAhc02zQA==}
     cpu: [ppc64]
     os: [linux]
     libc: [musl]
 
-  '@dprint/linux-riscv64-glibc@0.57.4':
-    resolution: {integrity: sha512-pWBdHK8SKt9IGldbuZGbec37RyQqP4zqsWfpq7iyH+m33f7Aagus5ktvKF85KYfLTewIg+ev3vlxryB9iHBiNA==}
+  '@dprint/linux-riscv64-glibc@0.66.0':
+    resolution: {integrity: sha512-TCk91RWIu2vyszI2UxdwSjmzsikL4InmdsEdNkiUPfou+caWnRhqAqkXyU44BwVJVok6UOHa9SWlvetpcstjdg==}
     cpu: [riscv64]
     os: [linux]
     libc: [glibc]
 
-  '@dprint/linux-x64-glibc@0.57.4':
-    resolution: {integrity: sha512-BYrSdjYo+nfUgXqgIbZZQnHvpM6UP7Dipfsuzxs0JmuHZRRkJIPjDdj/Qpbn/5Qv1gC4eV0cZsxRu8B634wkig==}
+  '@dprint/linux-riscv64-musl@0.66.0':
+    resolution: {integrity: sha512-ezRwziqVp56tUKhBm1AEkv9l5nVQvQmlKlvWguXj1gCPfbZhspj+LAQsXFDtsOWz/pMVFGhVmeU/G1sqqGVhFA==}
+    cpu: [riscv64]
+    os: [linux]
+    libc: [musl]
+
+  '@dprint/linux-s390x-glibc@0.66.0':
+    resolution: {integrity: sha512-zlw8/R+/s+s6EYQK2btS4aIMiuV6XRT4WB3IvROpzy+kIZ9GeJ2YyrRpUIT3wlIMt40OJrKH5jCyc6v5L49i7Q==}
+    cpu: [s390x]
+    os: [linux]
+    libc: [glibc]
+
+  '@dprint/linux-x64-glibc@0.66.0':
+    resolution: {integrity: sha512-y42obQdgrq2eHNNm3eRNS+Oxwadah7hs0JE/dsbVpqL62wJKApaaZ7rBYyoHC4nUIUi8HlPK3Rp7fnIkvXSNxw==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@dprint/linux-x64-musl@0.57.4':
-    resolution: {integrity: sha512-pBRF5Kfv59FLtWYWWKpDLOv2+uTIr/XG2oMuRBiXXZom0b506aMm3zKCZ7z5ELeIYutPpASfkDbHcsyTY0ky6w==}
+  '@dprint/linux-x64-musl@0.66.0':
+    resolution: {integrity: sha512-SUW3P1+jq5bbpA35esJxq0IQCWtLQorzpMC06Gna0SXytE21t2ntmZQL1psDOaLI0Gcebm1eqPGmXAcgTDrXSw==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
@@ -918,13 +940,13 @@ packages:
   '@dprint/typescript@0.96.1':
     resolution: {integrity: sha512-mz/nINSFQh1R5i2Qy90SWOCCK4SgNGRkNhCZba7LYmUkE4Zi8/45p8l8pqc9yN1fb4XY5Muhrzdh5Q3jFsYimw==}
 
-  '@dprint/win32-arm64@0.57.4':
-    resolution: {integrity: sha512-bGEtcSjl6T4xjwr9nUF5kgd3174NP7yb338+Ulqq5DMYcSN4ibI62eVQKBTuyLWByz56aVOL06dj8pKTUzn+yQ==}
+  '@dprint/win32-arm64@0.66.0':
+    resolution: {integrity: sha512-L6PwYMyQJIUTAqa6Vl/jjH486hPStoq1RWi2RAMHuJnCdyp9gncO228kgwUrkgnta/yi+PPtt0voc3u2Ncw0Cg==}
     cpu: [arm64]
     os: [win32]
 
-  '@dprint/win32-x64@0.57.4':
-    resolution: {integrity: sha512-P91JJG2sDvK+SvZHdqjKygy7fYABbMH1KYop+WCowyjZUin09977qltdXwJ1vb77Cbi2OD0GWUuAlqO0PjNmaw==}
+  '@dprint/win32-x64@0.66.0':
+    resolution: {integrity: sha512-6uCBjvOa+OP6srf0jrAQjlJ3Gw5aHQa4s7ybzaU8TNANaCPFM2Zv+FnsYZ2U6J0vSoZ6DkJp4Sc6mqocXRKnIg==}
     cpu: [x64]
     os: [win32]
 
@@ -1530,12 +1552,14 @@ packages:
   '@opentelemetry/sdk-trace-base@2.10.0':
     resolution: {integrity: sha512-GuYQQT7QD2EeO8lcZLRQzcbOyhqAzL+6WWTKTU9mSUBYBazkEDl+VrQcXQhbB08OWM9anD1aHleVadzulpOaUQ==}
     engines: {node: ^18.19.0 || >=20.6.0}
+    deprecated: Use @opentelemetry/sdk-trace package
     peerDependencies:
       '@opentelemetry/api': '>=1.3.0 <1.10.0'
 
   '@opentelemetry/sdk-trace-node@2.10.0':
     resolution: {integrity: sha512-GZK/G6oZyBLGlH1pUgeDch7D91KoHd2uotUGIkWCPi9GI5T9X0p4L7nNAMDR1BQjkRYoDqo+ddfVx9t5Uhys+Q==}
     engines: {node: ^18.19.0 || >=20.6.0}
+    deprecated: Use @opentelemetry/sdk-trace package
     peerDependencies:
       '@opentelemetry/api': '>=1.0.0 <1.10.0'
 
@@ -3170,8 +3194,8 @@ packages:
     resolution: {integrity: sha512-1gxPBJpI/pcjQhKgIU91II6Wkay+dLcN3M6rf2uwP8hRur3HtQXjVrdAK3sjC0piaEuxzMwjXChcETiJl47lAQ==}
     engines: {node: '>=18'}
 
-  dprint@0.57.4:
-    resolution: {integrity: sha512-iiorgfJrrV7DDf7S9AB/d5ZB59Jn5idMDQoU7o6H9m6AvGVaLAPrGTAslmTwykkft9CYbWzqUrKjmKT80KWmAA==}
+  dprint@0.66.0:
+    resolution: {integrity: sha512-Jpx4KHQnpRkLtHCitwdX/IcHgIQPTIxa8oIWJa+33nLQY2E8scjkSaj1rhqw5dV87uqolfJz6pqSGZy4dQCaPg==}
     hasBin: true
 
   dunder-proto@1.0.1:
@@ -4048,8 +4072,8 @@ packages:
   known-css-properties@0.37.0:
     resolution: {integrity: sha512-JCDrsP4Z1Sb9JwG0aJ8Eo2r7k4Ou5MwmThS/6lcIe1ICyb7UBJKGRIUUdqc2ASdE/42lgz6zFUnzAIhtXnBVrQ==}
 
-  legacy-javascript@0.0.1:
-    resolution: {integrity: sha512-lPyntS4/aS7jpuvOlitZDFifBCb4W8L/3QU0PLbUTUj+zYah8rfVjYic88yG7ZKTxhS5h9iz7duT8oUXKszLhg==}
+  legacy-javascript@0.0.4:
+    resolution: {integrity: sha512-UTmeKBVxnfJcpmpOvzzNnLsQT99BXHpPlc/ZKddIRmWmrR0fw6335I3lq4+sJoP60UTbBNaYsGYVPc65YB1x3A==}
 
   leven@3.1.0:
     resolution: {integrity: sha512-qsda+H8jTaUaN/x5vzW2rzc+8Rw4TAQ/4KjB46IwK5VH+IlVeeeje/EoZRpiXvIqjFgK84QffqPztGI3VBLG1A==}
@@ -6605,55 +6629,67 @@ snapshots:
     dependencies:
       postcss-selector-parser: 7.1.5
 
-  '@dprint/android-arm64@0.57.4':
+  '@dprint/android-arm64@0.66.0':
     optional: true
 
-  '@dprint/android-x64@0.57.4':
+  '@dprint/android-x64@0.66.0':
     optional: true
 
-  '@dprint/darwin-arm64@0.57.4':
+  '@dprint/darwin-arm64@0.66.0':
     optional: true
 
-  '@dprint/darwin-x64@0.57.4':
+  '@dprint/darwin-x64@0.66.0':
+    optional: true
+
+  '@dprint/freebsd-arm64@0.66.0':
+    optional: true
+
+  '@dprint/freebsd-x64@0.66.0':
     optional: true
 
   '@dprint/json@0.25.0': {}
 
-  '@dprint/linux-arm64-glibc@0.57.4':
+  '@dprint/linux-arm64-glibc@0.66.0':
     optional: true
 
-  '@dprint/linux-arm64-musl@0.57.4':
+  '@dprint/linux-arm64-musl@0.66.0':
     optional: true
 
-  '@dprint/linux-loong64-glibc@0.57.4':
+  '@dprint/linux-loong64-glibc@0.66.0':
     optional: true
 
-  '@dprint/linux-loong64-musl@0.57.4':
+  '@dprint/linux-loong64-musl@0.66.0':
     optional: true
 
-  '@dprint/linux-ppc64-glibc@0.57.4':
+  '@dprint/linux-ppc64-glibc@0.66.0':
     optional: true
 
-  '@dprint/linux-ppc64-musl@0.57.4':
+  '@dprint/linux-ppc64-musl@0.66.0':
     optional: true
 
-  '@dprint/linux-riscv64-glibc@0.57.4':
+  '@dprint/linux-riscv64-glibc@0.66.0':
     optional: true
 
-  '@dprint/linux-x64-glibc@0.57.4':
+  '@dprint/linux-riscv64-musl@0.66.0':
     optional: true
 
-  '@dprint/linux-x64-musl@0.57.4':
+  '@dprint/linux-s390x-glibc@0.66.0':
+    optional: true
+
+  '@dprint/linux-x64-glibc@0.66.0':
+    optional: true
+
+  '@dprint/linux-x64-musl@0.66.0':
     optional: true
 
   '@dprint/markdown@0.24.0': {}
 
   '@dprint/typescript@0.96.1': {}
 
-  '@dprint/win32-arm64@0.57.4':
+  '@dprint/win32-arm64@0.66.0':
     optional: true
 
-  '@dprint/win32-x64@0.57.4':
+  '@dprint/win32-x64@0.66.0':
     optional: true
 
   '@emnapi/core@1.11.2':
@@ -7376,7 +7412,7 @@ snapshots:
 
   '@paulirish/trace_engine@0.0.65':
     dependencies:
-      legacy-javascript: 0.0.1
+      legacy-javascript: 0.0.4
       third-party-web: 0.30.0
 
   '@playwright/test@1.63.0':
@@ -8683,23 +8719,27 @@ snapshots:
     dependencies:
       type-fest: 4.41.0
 
-  dprint@0.57.4:
+  dprint@0.66.0:
     optionalDependencies:
-      '@dprint/android-arm64': 0.57.4
-      '@dprint/android-x64': 0.57.4
-      '@dprint/darwin-arm64': 0.57.4
-      '@dprint/darwin-x64': 0.57.4
-      '@dprint/linux-arm64-glibc': 0.57.4
-      '@dprint/linux-arm64-musl': 0.57.4
-      '@dprint/linux-loong64-glibc': 0.57.4
-      '@dprint/linux-loong64-musl': 0.57.4
-      '@dprint/linux-ppc64-glibc': 0.57.4
-      '@dprint/linux-ppc64-musl': 0.57.4
-      '@dprint/linux-riscv64-glibc': 0.57.4
-      '@dprint/linux-x64-glibc': 0.57.4
-      '@dprint/linux-x64-musl': 0.57.4
-      '@dprint/win32-arm64': 0.57.4
-      '@dprint/win32-x64': 0.57.4
+      '@dprint/android-arm64': 0.66.0
+      '@dprint/android-x64': 0.66.0
+      '@dprint/darwin-arm64': 0.66.0
+      '@dprint/darwin-x64': 0.66.0
+      '@dprint/freebsd-arm64': 0.66.0
+      '@dprint/freebsd-x64': 0.66.0
+      '@dprint/linux-arm64-glibc': 0.66.0
+      '@dprint/linux-arm64-musl': 0.66.0
+      '@dprint/linux-loong64-glibc': 0.66.0
+      '@dprint/linux-loong64-musl': 0.66.0
+      '@dprint/linux-ppc64-glibc': 0.66.0
+      '@dprint/linux-ppc64-musl': 0.66.0
+      '@dprint/linux-riscv64-glibc': 0.66.0
+      '@dprint/linux-riscv64-musl': 0.66.0
+      '@dprint/linux-s390x-glibc': 0.66.0
+      '@dprint/linux-x64-glibc': 0.66.0
+      '@dprint/linux-x64-musl': 0.66.0
+      '@dprint/win32-arm64': 0.66.0
+      '@dprint/win32-x64': 0.66.0
 
   dunder-proto@1.0.1:
     dependencies:
@@ -9673,7 +9713,7 @@ snapshots:
 
   known-css-properties@0.37.0: {}
 
-  legacy-javascript@0.0.1: {}
+  legacy-javascript@0.0.4: {}
 
   leven@3.1.0: {}
 
